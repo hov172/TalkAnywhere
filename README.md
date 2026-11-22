@@ -9,15 +9,19 @@ Speech is captured, transcribed, translated, and spoken back on device whenever
 the selected speech and translation models support it. There are no accounts,
 no analytics, and nothing to pay for.
 
-## Join the beta on TestFlight
+## Get it on the App Store
 
-**[Join the Talk Anywhere beta](https://testflight.apple.com/join/ECzs4YdM)**
+**[Download Talk Anywhere: Translator](https://apps.apple.com/app/talk-anywhere-translator/id6792438034)** — free, no accounts, no ads.
+
+### Beta builds on TestFlight
+
+Want new features before they reach the App Store? **[Join the Talk Anywhere beta](https://testflight.apple.com/join/ECzs4YdM)**:
 
 1. Install [TestFlight](https://apps.apple.com/app/testflight/id899247664) from the App Store.
 2. Open the link above on your iPhone and tap **Accept**, then **Install**.
-3. Builds expire after 90 days; TestFlight will prompt you when a new one is available.
+3. Beta builds expire after 90 days; TestFlight will prompt you when a new one is available.
 
-Current build: **0.4.18 (86)**. Requires iOS 18 or later. Screenshots below are from build 82 (iPhone 17 Pro Max simulator; the Live Camera shot is from an iPhone 15 Pro Max).
+App Store version: **0.4.18 (86)**. Requires iOS 18 or later. Screenshots below are from build 82 (iPhone 17 Pro Max simulator; the Live Camera shot is from an iPhone 15 Pro Max).
 
 ### What's new in 0.4.17
 
@@ -50,7 +54,7 @@ Current build: **0.4.18 (86)**. Requires iOS 18 or later. Screenshots below are 
 
 ## Feedback
 
-Shake the device inside TestFlight, or open an [issue](../../issues) here.
+Open an [issue](../../issues) here, or shake the device inside TestFlight if you are on a beta build.
 
 ## Source code
 
