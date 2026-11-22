@@ -23,6 +23,10 @@ Want new features before they reach the App Store? **[Join the Talk Anywhere bet
 
 App Store version: **0.4.18 (86)**. Requires iOS 18 or later. Screenshots below are from build 82 (iPhone 17 Pro Max simulator; the Live Camera shot is from an iPhone 15 Pro Max).
 
+### What's new in 0.4.18
+
+First App Store release. Same app as the 0.4.17 beta, plus a privacy manifest declaring what the app already was: no tracking, no data collected, no accounts. The privacy policy is at [hov172.github.io/TalkAnywhere/PRIVACY](https://hov172.github.io/TalkAnywhere/PRIVACY).
+
 ### What's new in 0.4.17
 
 - **Conversation stays smooth while people talk.** The transcript no longer redraws every turn each time a partial transcript arrives, and the first press of a session arms faster.
