@@ -11,7 +11,9 @@ no analytics, and nothing to pay for.
 
 ## Get it on the App Store
 
-**[Download Talk Anywhere: Translator](https://apps.apple.com/app/talk-anywhere-translator/id6792438034)** — free, no accounts, no ads.
+**[Download Talk Anywhere: Translator](https://apps.apple.com/app/talk-anywhere-translator/id6792438034)** · [Join the public TestFlight beta](https://testflight.apple.com/join/ECzs4YdM)
+
+Free, with no accounts or ads.
 
 ### Beta builds on TestFlight
 
