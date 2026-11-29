@@ -23,6 +23,12 @@ Want new features before they reach the App Store? **[Join the Talk Anywhere bet
 
 App Store version: **0.4.18 (86)**. Requires iOS 18 or later. Screenshots below are from build 82 (iPhone 17 Pro Max simulator; the Live Camera shot is from an iPhone 15 Pro Max).
 
+### In App Review · 0.4.22 (build 103)
+
+Live Camera and Scan area show the original text and its translation together in one scrollable card. Drag the handle to resize it, or choose a default size and opening camera mode in Settings. Once Live Camera translates a steady view, the results stay in place until you tap **Refresh** to scan again.
+
+Build 103 was submitted for App Review and assigned to internal TestFlight testers.
+
 ### What's new in 0.4.18
 
 First App Store release. Same app as the 0.4.17 beta, plus a privacy manifest declaring what the app already was: no tracking, no data collected, no accounts. The privacy policy is at [hov172.github.io/TalkAnywhere/PRIVACY](https://hov172.github.io/TalkAnywhere/PRIVACY).
