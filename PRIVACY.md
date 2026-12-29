@@ -42,11 +42,6 @@ itself** (which happens on-device).
   **Offline readiness** screen (Settings → Languages) says so for your current
   pair *before* you speak, so you can see it in advance rather than after the
   fact.
-- **Offline translation packs (Hugging Face).** When you explicitly choose to
-  download an offline translation pack, the app makes its own network requests
-  to Hugging Face's servers (`huggingface.co`) to fetch the NLLB model files.
-  This happens only when you initiate a pack download; no request is made
-  otherwise. Once downloaded, translation with these packs runs on-device.
 - **Google ML Kit translation models.** Talk Anywhere uses Google ML Kit (see
   "Third-party SDKs" below) for a tier of supported languages. When you select
   a language served by Google ML Kit, the SDK downloads the corresponding
@@ -85,8 +80,8 @@ Talk Anywhere includes **Google ML Kit** (the `GoogleMLKit/Translate` component)
 for a tier of supported languages and **WhisperKit** for local speech
 recognition. ML Kit downloads translation models from Google when needed; the
 translation itself then runs on-device. ML Kit's default usage and diagnostics
-reporting is disabled in this app. The Whisper Base and Small models ship in the
-app and run locally.
+reporting is disabled in this app. The Whisper Base and Small speech models and
+the M2M-100 translation model ship in the app, run locally and need no download.
 
 ## Camera and photos
 

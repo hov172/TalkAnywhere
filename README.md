@@ -23,13 +23,15 @@ Want new features before they reach the App Store? **[Join the Talk Anywhere bet
 2. Open the link above on your iPhone and tap **Accept**, then **Install**.
 3. Beta builds expire after 90 days; TestFlight will prompt you when a new one is available.
 
-App Store version: **0.4.18 (86)**. Requires iOS 18 or later. Screenshots below are from build 82 (iPhone 17 Pro Max simulator; the Live Camera shot is from an iPhone 15 Pro Max).
+App Store version: **0.4.22 (103)**. Requires iOS 18 or later. Screenshots below are from build 82 (iPhone 17 Pro Max simulator; the Live Camera shot is from an iPhone 15 Pro Max).
 
-### In App Review · 0.4.22 (build 103)
+### In App Review · 0.4.23 (build 104)
+
+Long pasted text now translates instead of spinning and failing. Voice input for languages that use the built-in Whisper model now works on a new install with no connection. The offline models list now shows all 100 languages.
+
+### What's new in 0.4.22
 
 Live Camera and Scan area show the original text and its translation together in one scrollable card. Drag the handle to resize it, or choose a default size and opening camera mode in Settings. Once Live Camera translates a steady view, the results stay in place until you tap **Refresh** to scan again.
-
-Build 103 was submitted for App Review and assigned to internal TestFlight testers.
 
 ### What's new in 0.4.18
 
