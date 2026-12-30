@@ -25,9 +25,9 @@ Want new features before they reach the App Store? **[Join the Talk Anywhere bet
 
 App Store version: **0.4.22 (103)**. Requires iOS 18 or later. Screenshots below are from build 82 (iPhone 17 Pro Max simulator; the Live Camera shot is from an iPhone 15 Pro Max).
 
-### In App Review · 0.4.23 (build 104)
+### In App Review · 0.4.24 (build 105)
 
-Long pasted text now translates instead of spinning and failing. Voice input for languages that use the built-in Whisper model now works on a new install with no connection. The offline models list now shows all 100 languages.
+Live Camera waits for a clear read, handles sideways and upside-down text, and has a Rescan button. The scan area fits itself to the text, and camera results no longer show blank gaps. Medicine labels remind you to check drug names on the pack. A spoken turn that fails to translate can be retried. Long pasted text translates, built-in voice models work offline on a new install, and the offline list shows all 100 languages.
 
 ### What's new in 0.4.22
 
